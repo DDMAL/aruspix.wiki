@@ -1,5 +1,4 @@
-Aruspix uses three libraries that have to be installed on your system for it to compile. 
-They are the following:
+Aruspix uses three libraries that have to be installed on your system for it to compile. They are the following:
 
 * IM 3.x ([http://www.tecgraf.puc-rio.br/im/](http://www.tecgraf.puc-rio.br/im/)) 
 * Torch 3.0 ([http://www.torch.ch/](http://www.torch.ch/))
