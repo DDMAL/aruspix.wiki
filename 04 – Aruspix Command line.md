@@ -1,4 +1,4 @@
-This section outlinse the steps involved in compiling the Command-line version of Aruspix. The library dependencies are identical as to the ones for the GUI version, with the exception of wxWidgets for which only the wxbase module is necessary. 
+This section outlines the steps involved in compiling the Command-line version of Aruspix. The library dependencies are identical as to the ones for the GUI version, with the exception of wxWidgets for which only the wxbase module is necessary. 
 
 ## Mac OS X ##
 
@@ -47,3 +47,16 @@ For building the Command-line version on Linux, you have to run:
 	cd cmd-line
 	cmake . -DwxDir=/usr/local/bin -DimDir=/path/to/imlib -DimDir=/path/to/torch
 	make
+
+## Using the Command-line version ##
+
+The Command-line version simply takes a TIFF image as input and generates an Aruspix file with the recognition content. Using the sample image sample/test.tiff in ./cmd-line, you can run:
+
+	./aruspix-cmdline sample/test.tiff
+
+This should generate a sample/test.axz Aruspix recognition file. The file can be edited using the Aruspix GUI version. It is also possible to extract its content for other uses. Since Aruspix files are ZIP archives, you need to run:
+
+	cd sample
+	unzip test.axz page.mei
+
+This will extract the MEI file for the page.
