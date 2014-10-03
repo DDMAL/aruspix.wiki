@@ -30,12 +30,10 @@ For MacOS X, Torch 3 is available pre-compiled:
 
 For building Torch 3 from the sources see the Linux section below.
 
-### wxWidgets ###
+### wxWidgets 2.8 or 3.0 ###
 	
 * Create two directories within the wxWidgets directory: osx-static, osx-static-debug.
 * In the osx-static-debug directory run the following commands to compile for debug mode:
-
-NOTE: this was tested with xcode 4.3, with command line tools installed (or wx will not compile).
 
 Configure command:
 
