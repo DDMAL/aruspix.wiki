@@ -97,7 +97,7 @@ Aside from the typical development utilities, a few additional libraries might h
 For building the Command-line version on Linux, you have to run:
 
 	cd cmd-line
-	cmake . -DwxDir=/usr/local/bin -DimDir=/path/to/imlib -DimDir=/path/to/torch
+	cmake . -DwxDir=/usr/local/bin -DimDir=/path/to/imlib -DtorchDir=/path/to/torch
 	make
 
 ## Using the Command-line version ##
