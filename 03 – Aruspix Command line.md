@@ -92,7 +92,7 @@ Configure command:
 
 Aside from the typical development utilities, a few additional libraries might have to be installed
 
-	sudo apt-get install libgtk2.0-dev libxml2-dev libuuid-dev uuid-dev
+	sudo apt-get install libxml2-dev libuuid-dev uuid-dev
 
 For building the Command-line version on Linux, you have to run:
 
