@@ -46,7 +46,7 @@ This was tested on Ubuntu 12.04 (32-bits) and 14.10 (64-bits).
 
 ### IM Lib (3.6) ###
 
-IM Lib is available from [http://www.tecgraf.puc-rio.br/im/](http://www.tecgraf.puc-rio.br/im/). The version currently used (3.6) is available from [SourceForge](http://downloads.sourceforge.net/project/imtoolkit/3.6.3/Docs%20and%20Sources/im-3.6.3_Sources.tar.gz).
+IM Lib is available from [http://www.tecgraf.puc-rio.br/im/](http://www.tecgraf.puc-rio.br/im/). The version currently used (3.6) is available from [SourceForge](http://downloads.sourceforge.net/project/imtoolkit/3.6.3/Docs%20and%20Sources/im-3.6.3_Sources.tar.gz). Only version **3.6** will work for now.
 
 Make sure the that the library (pre-compiled or built from sources) has the following sturcture:
 
